@@ -1,0 +1,319 @@
+ Entering Gaussian System, Link 0=C:\G09W\g09.exe
+ Input=C:\workspace\sn2_reaction_reaction_wall\data\raw\gaussian_inputs\SetC_N3_Benzyl_F_qst2.gjf
+ Output=C:\workspace\sn2_reaction_reaction_wall\data\raw\gaussian_inputs\SetC_N3_Benzyl_F_qst2.log
+ Initial command:
+ C:\G09W\l1.exe ".\Gau-6840.inp" "C:\workspace\sn2_reaction_reaction_wall\data\raw\gaussian_inputs\SetC_N3_Benzyl_F_qst2.log" /scrdir=".\"
+ Entering Link 1 = C:\G09W\l1.exe PID=     15756.
+  
+ Copyright (c) 1988,1990,1992,1993,1995,1998,2003,2009,2013,
+            Gaussian, Inc.  All Rights Reserved.
+  
+ This is part of the Gaussian(R) 09 program.  It is based on
+ the Gaussian(R) 03 system (copyright 2003, Gaussian, Inc.),
+ the Gaussian(R) 98 system (copyright 1998, Gaussian, Inc.),
+ the Gaussian(R) 94 system (copyright 1995, Gaussian, Inc.),
+ the Gaussian 92(TM) system (copyright 1992, Gaussian, Inc.),
+ the Gaussian 90(TM) system (copyright 1990, Gaussian, Inc.),
+ the Gaussian 88(TM) system (copyright 1988, Gaussian, Inc.),
+ the Gaussian 86(TM) system (copyright 1986, Carnegie Mellon
+ University), and the Gaussian 82(TM) system (copyright 1983,
+ Carnegie Mellon University). Gaussian is a federally registered
+ trademark of Gaussian, Inc.
+  
+ This software contains proprietary and confidential information,
+ including trade secrets, belonging to Gaussian, Inc.
+  
+ This software is provided under written license and may be
+ used, copied, transmitted, or stored only in accord with that
+ written license.
+  
+ The following legend is applicable only to US Government
+ contracts under FAR:
+  
+                    RESTRICTED RIGHTS LEGEND
+  
+ Use, reproduction and disclosure by the US Government is
+ subject to restrictions as set forth in subparagraphs (a)
+ and (c) of the Commercial Computer Software - Restricted
+ Rights clause in FAR 52.227-19.
+  
+ Gaussian, Inc.
+ 340 Quinnipiac St., Bldg. 40, Wallingford CT 06492
+  
+  
+ ---------------------------------------------------------------
+ Warning -- This program may not be used in any manner that
+ competes with the business of Gaussian, Inc. or will provide
+ assistance to any competitor of Gaussian, Inc.  The licensee
+ of this program is prohibited from giving any competitor of
+ Gaussian, Inc. access to this program.  By using this program,
+ the user acknowledges that Gaussian, Inc. is engaged in the
+ business of creating and licensing software in the field of
+ computational chemistry and represents and warrants to the
+ licensee that it is not a competitor of Gaussian, Inc. and that
+ it will not use this program in any manner prohibited above.
+ ---------------------------------------------------------------
+  
+
+ Cite this work as:
+ Gaussian 09, Revision D.01,
+ M. J. Frisch, G. W. Trucks, H. B. Schlegel, G. E. Scuseria, 
+ M. A. Robb, J. R. Cheeseman, G. Scalmani, V. Barone, B. Mennucci, 
+ G. A. Petersson, H. Nakatsuji, M. Caricato, X. Li, H. P. Hratchian, 
+ A. F. Izmaylov, J. Bloino, G. Zheng, J. L. Sonnenberg, M. Hada, 
+ M. Ehara, K. Toyota, R. Fukuda, J. Hasegawa, M. Ishida, T. Nakajima, 
+ Y. Honda, O. Kitao, H. Nakai, T. Vreven, J. A. Montgomery, Jr., 
+ J. E. Peralta, F. Ogliaro, M. Bearpark, J. J. Heyd, E. Brothers, 
+ K. N. Kudin, V. N. Staroverov, T. Keith, R. Kobayashi, J. Normand, 
+ K. Raghavachari, A. Rendell, J. C. Burant, S. S. Iyengar, J. Tomasi, 
+ M. Cossi, N. Rega, J. M. Millam, M. Klene, J. E. Knox, J. B. Cross, 
+ V. Bakken, C. Adamo, J. Jaramillo, R. Gomperts, R. E. Stratmann, 
+ O. Yazyev, A. J. Austin, R. Cammi, C. Pomelli, J. W. Ochterski, 
+ R. L. Martin, K. Morokuma, V. G. Zakrzewski, G. A. Voth, 
+ P. Salvador, J. J. Dannenberg, S. Dapprich, A. D. Daniels, 
+ O. Farkas, J. B. Foresman, J. V. Ortiz, J. Cioslowski, 
+ and D. J. Fox, Gaussian, Inc., Wallingford CT, 2013.
+ 
+ ******************************************
+ Gaussian 09:  EM64W-G09RevD.01 13-Apr-2013
+                10-Mar-2026 
+ ******************************************
+ %chk=SetC_N3_Benzyl_F.chk
+ %nprocshared=4
+ Will use up to    4 processors via shared memory.
+ %mem=4GB
+ ----------------------------------------------------------------------
+ #p b3lyp/6-31+g(d) opt=(qst2,calcfc,cartesian,maxcycles=100) freq scf=
+ xqc
+ ----------------------------------------------------------------------
+ 1/5=1,6=100,10=4,14=-1,18=20,26=3,27=202,38=1/1,3;
+ 2/9=110,12=2,17=6,18=5,40=1/2;
+ 3/5=1,6=6,7=11,11=2,16=1,25=1,30=1,71=2,74=-5,140=1/1,2,3;
+ 4//1;
+ 5/5=2,8=3,13=1,38=5/2,8;
+ 8/6=4,10=90,11=11/1;
+ 11/6=1,8=1,9=11,15=111,16=1/1,2,10;
+ 10/6=1,13=1/2;
+ 6/7=2,8=2,9=2,10=2,28=1/1;
+ 7/10=1,18=20,25=1/1,2,3,16;
+ 1/5=1,6=100,10=4,14=-1,18=20,26=3,27=202/3(2);
+ 2/9=110/2;
+ 99//99;
+ 2/9=110/2;
+ 3/5=1,6=6,7=11,11=2,16=1,25=1,30=1,71=1,74=-5/1,2,3;
+ 4/5=5,16=3,69=1/1;
+ 5/5=2,8=3,13=1,38=5/2,8;
+ 7//1,2,3,16;
+ 1/5=1,6=100,14=-1,18=20,26=3,27=202/3(-5);
+ 2/9=110/2;
+ 6/7=2,8=2,9=2,10=2,19=2,28=1/1;
+ 99/9=1/99;
+ Leave Link    1 at Tue Mar 10 17:39:13 2026, MaxMem=   536870912 cpu:         1.0
+ (Enter C:\G09W\l101.exe)
+ -----------------------------------
+ Reactant state for SetC_N3_Benzyl_F
+ -----------------------------------
+ Symbolic Z-matrix:
+ Charge = -1 Multiplicity = 1
+ F                     0.        0.        1.33944 
+ C                     0.        0.        0. 
+ C                    -0.72758  -0.96572  -0.68444 
+ C                    -0.72878  -0.96684  -2.08028 
+ C                     0.00509  -0.00381  -2.79247 
+ C                    -0.00674   0.00508  -4.2966 
+ Cl                   -1.34101   1.00612  -4.90106 
+ C                     0.7252    0.96955  -2.08027 
+ C                     0.72446   0.96807  -0.68444 
+ H                    -1.29232  -1.70686  -0.12799 
+ H                    -1.3103   -1.7191   -2.60965 
+ H                    -0.12782  -1.00812  -4.69362 
+ H                     0.93215   0.40469  -4.69364 
+ H                     1.2854    1.73782  -2.60964 
+ H                     1.27866   1.71711  -0.12798 
+ N                     0.15      0.15     -3.5 
+ N                     0.15      0.15     -4.96 
+ N                     0.15      0.15     -6.42 
+ 
+ ----------------------------------
+ Product state for SetC_N3_Benzyl_F
+ ----------------------------------
+ Symbolic Z-matrix:
+ Charge = -1 Multiplicity = 1
+ F                     0.15      0.15      3.5 
+ C                     0.        0.        0. 
+ C                    -0.72513  -0.96247   0.70766 
+ C                    -0.74041  -0.95422   2.10515 
+ C                    -0.04301   0.03122   2.81795 
+ C                    -0.04688   0.03402   4.32169 
+ Cl                    1.29696  -0.94153   4.94669 
+ C                     0.67788   0.99961   2.10516 
+ C                     0.69046   0.98764   0.70766 
+ H                    -1.28129  -1.72571   0.16903 
+ H                    -1.30015  -1.72398   2.633 
+ H                     0.05438   1.05183   4.71243 
+ H                    -0.98325  -0.37754   4.71242 
+ H                     1.23634   1.77029   2.63301 
+ H                     1.24383   1.7529    0.16903 
+ N                     0.        0.       -1.40133 
+ N                     0.935    -0.67866  -1.87011 
+ N                     1.78596  -1.29633  -2.3125 
+ 
+ Iteration  1 RMS(Cart)=  0.07653205 RMS(Int)=  1.31424349
+ Iteration  2 RMS(Cart)=  0.05944888 RMS(Int)=  1.28529853
+ Iteration  3 RMS(Cart)=  0.06121353 RMS(Int)=  1.26099036
+ Iteration  4 RMS(Cart)=  0.02866587 RMS(Int)=  1.25049802
+ Iteration  5 RMS(Cart)=  0.00234457 RMS(Int)=  1.24965564
+ Iteration  6 RMS(Cart)=  0.00232489 RMS(Int)=  1.24882276
+ Iteration  7 RMS(Cart)=  0.00230928 RMS(Int)=  1.24799784
+ Iteration  8 RMS(Cart)=  0.00229661 RMS(Int)=  1.24717979
+ Iteration  9 RMS(Cart)=  0.00228609 RMS(Int)=  1.24636778
+ Iteration 10 RMS(Cart)=  0.00227723 RMS(Int)=  1.24556118
+ Iteration 11 RMS(Cart)=  0.00226963 RMS(Int)=  1.24475950
+ Iteration 12 RMS(Cart)=  0.00226302 RMS(Int)=  1.24396234
+ Iteration 13 RMS(Cart)=  0.00225719 RMS(Int)=  1.24316938
+ Iteration 14 RMS(Cart)=  0.00225196 RMS(Int)=  1.24238037
+ Iteration 15 RMS(Cart)=  0.00224721 RMS(Int)=  1.24159507
+ Iteration 16 RMS(Cart)=  0.00224285 RMS(Int)=  1.24081329
+ Iteration 17 RMS(Cart)=  0.00223870 RMS(Int)=  1.24003486
+ Iteration 18 RMS(Cart)=  0.00223489 RMS(Int)=  1.23925955
+ Iteration 19 RMS(Cart)=  0.00223124 RMS(Int)=  1.23848709
+ Iteration 20 RMS(Cart)=  0.00222771 RMS(Int)=  1.23771710
+ Iteration 21 RMS(Cart)=  0.00222425 RMS(Int)=  1.23694876
+ Iteration 22 RMS(Cart)=  0.00222080 RMS(Int)=  1.23617963
+ Iteration 23 RMS(Cart)=  0.00221709 RMS(Int)=  1.23538628
+ Iteration 24 RMS(Cart)=  0.00221297 RMS(Int)=  1.27557727
+ Iteration 25 RMS(Cart)=  0.04527360 RMS(Int)=  1.26032612
+ Iteration 26 RMS(Cart)=  0.06575744 RMS(Int)=  1.23962999
+ Iteration 27 RMS(Cart)=  0.05876626 RMS(Int)=  1.22214417
+ Iteration 28 RMS(Cart)=  0.04969109 RMS(Int)=  1.20720983
+ Iteration 29 RMS(Cart)=  0.03393291 RMS(Int)=  1.19428484
+ Iteration 30 RMS(Cart)=  0.02530965 RMS(Int)=  1.18211148
+ Iteration 31 RMS(Cart)=  0.00004891 RMS(Int)=  1.18208717
+ Iteration 32 RMS(Cart)=  0.00004918 RMS(Int)=  1.18206271
+ Iteration 33 RMS(Cart)=  0.00004945 RMS(Int)=  1.18203813
+ Iteration 34 RMS(Cart)=  0.00004973 RMS(Int)=  1.18201340
+ Iteration 35 RMS(Cart)=  0.00005000 RMS(Int)=  1.18198855
+ Iteration 36 RMS(Cart)=  0.00005028 RMS(Int)=  1.18196355
+ Iteration 37 RMS(Cart)=  0.00005056 RMS(Int)=  1.18193842
+ Iteration 38 RMS(Cart)=  0.00005085 RMS(Int)=  1.18191315
+ Iteration 39 RMS(Cart)=  0.00005113 RMS(Int)=  1.18188773
+ Iteration 40 RMS(Cart)=  0.00005142 RMS(Int)=  1.18186218
+ Iteration 41 RMS(Cart)=  0.00005171 RMS(Int)=  1.18183648
+ Iteration 42 RMS(Cart)=  0.00005200 RMS(Int)=  1.18181064
+ Iteration 43 RMS(Cart)=  0.00005230 RMS(Int)=  1.18178465
+ Iteration 44 RMS(Cart)=  0.00005259 RMS(Int)=  1.18175852
+ Iteration 45 RMS(Cart)=  0.00005289 RMS(Int)=  1.18173224
+ Iteration 46 RMS(Cart)=  0.00005319 RMS(Int)=  1.18170581
+ Iteration 47 RMS(Cart)=  0.00005350 RMS(Int)=  1.18167924
+ Iteration 48 RMS(Cart)=  0.00005380 RMS(Int)=  1.18165251
+ Iteration 49 RMS(Cart)=  0.00005411 RMS(Int)=  1.18162563
+ Iteration 50 RMS(Cart)=  0.00005442 RMS(Int)=  1.18159860
+ Iteration 51 RMS(Cart)=  0.00005473 RMS(Int)=  1.18157141
+ Iteration 52 RMS(Cart)=  0.00005505 RMS(Int)=  1.18154408
+ Iteration 53 RMS(Cart)=  0.00005536 RMS(Int)=  1.18151658
+ Iteration 54 RMS(Cart)=  0.00005568 RMS(Int)=  1.18148893
+ Iteration 55 RMS(Cart)=  0.00005601 RMS(Int)=  1.18146112
+ Iteration 56 RMS(Cart)=  0.00005633 RMS(Int)=  1.18143315
+ Iteration 57 RMS(Cart)=  0.00005665 RMS(Int)=  1.18140502
+ Iteration 58 RMS(Cart)=  0.00005698 RMS(Int)=  1.18137674
+ Iteration 59 RMS(Cart)=  0.00005731 RMS(Int)=  1.18134828
+ Iteration 60 RMS(Cart)=  0.00005765 RMS(Int)=  1.18131967
+ Iteration 61 RMS(Cart)=  0.00005798 RMS(Int)=  1.18129089
+ Iteration 62 RMS(Cart)=  0.00005832 RMS(Int)=  1.18126195
+ Iteration 63 RMS(Cart)=  0.00005866 RMS(Int)=  1.18123283
+ Iteration 64 RMS(Cart)=  0.00005900 RMS(Int)=  1.18120355
+ Iteration 65 RMS(Cart)=  0.00005935 RMS(Int)=  1.18117411
+ Iteration 66 RMS(Cart)=  0.00005969 RMS(Int)=  1.18114449
+ Iteration 67 RMS(Cart)=  0.00006004 RMS(Int)=  1.18111470
+ Iteration 68 RMS(Cart)=  0.00006039 RMS(Int)=  1.18108473
+ Iteration 69 RMS(Cart)=  0.00006075 RMS(Int)=  1.18105460
+ Iteration 70 RMS(Cart)=  0.00006110 RMS(Int)=  1.18102429
+ Iteration 71 RMS(Cart)=  0.00006146 RMS(Int)=  1.18099380
+ Iteration 72 RMS(Cart)=  0.00006183 RMS(Int)=  1.18096314
+ Iteration 73 RMS(Cart)=  0.00006219 RMS(Int)=  1.18093229
+ Iteration 74 RMS(Cart)=  0.00006256 RMS(Int)=  1.18090127
+ Iteration 75 RMS(Cart)=  0.00006293 RMS(Int)=  1.18087007
+ Iteration 76 RMS(Cart)=  0.00006330 RMS(Int)=  1.18083868
+ Iteration 77 RMS(Cart)=  0.00006367 RMS(Int)=  1.18080711
+ Iteration 78 RMS(Cart)=  0.00006405 RMS(Int)=  1.18077536
+ Iteration 79 RMS(Cart)=  0.00006443 RMS(Int)=  1.18074342
+ Iteration 80 RMS(Cart)=  0.00006481 RMS(Int)=  1.18071129
+ Iteration 81 RMS(Cart)=  0.00006520 RMS(Int)=  1.18067898
+ Iteration 82 RMS(Cart)=  0.00006559 RMS(Int)=  1.18064647
+ Iteration 83 RMS(Cart)=  0.00006598 RMS(Int)=  1.18061377
+ Iteration 84 RMS(Cart)=  0.00006637 RMS(Int)=  1.18058088
+ Iteration 85 RMS(Cart)=  0.00006677 RMS(Int)=  1.18054780
+ Iteration 86 RMS(Cart)=  0.00006717 RMS(Int)=  1.18051451
+ Iteration 87 RMS(Cart)=  0.00006757 RMS(Int)=  1.18048104
+ Iteration 88 RMS(Cart)=  0.00006798 RMS(Int)=  1.18044736
+ Iteration 89 RMS(Cart)=  0.00006839 RMS(Int)=  1.18041348
+ Iteration 90 RMS(Cart)=  0.00006880 RMS(Int)=  1.18037940
+ Iteration 91 RMS(Cart)=  0.00006922 RMS(Int)=  1.18034512
+ Iteration 92 RMS(Cart)=  0.00006964 RMS(Int)=  1.18031063
+ Iteration 93 RMS(Cart)=  0.00007007 RMS(Int)=  1.18027593
+ Iteration 94 RMS(Cart)=  0.00007049 RMS(Int)=  1.18024103
+ Iteration 95 RMS(Cart)=  0.00007092 RMS(Int)=  1.18020592
+ Iteration 96 RMS(Cart)=  0.00007136 RMS(Int)=  1.18017059
+ Iteration 97 RMS(Cart)=  0.00007180 RMS(Int)=  1.18013505
+ Iteration 98 RMS(Cart)=  0.00007224 RMS(Int)=  1.18009929
+ Iteration 99 RMS(Cart)=  0.00007269 RMS(Int)=  1.18006332
+ Iteration100 RMS(Cart)=  0.00007314 RMS(Int)=  1.18002712
+ New curvilinear step not converged.
+ FormGI is forming the generalized inverse of G from B-inverse, IUseBI=4.
+ RedQX1 iteration     1 Try  1 RMS(Cart)=  0.11597260 RMS(Int)=  1.29245105 XScale=  4.39374543
+ RedQX1 iteration     1 Try  2 RMS(Cart)=  0.12135807 RMS(Int)=  1.18607481 XScale=  2.72970192
+ RedQX1 iteration     1 Try  3 RMS(Cart)=  0.11525638 RMS(Int)=  1.14154193 XScale=  2.21630734
+ RedQX1 iteration     1 Try  4 RMS(Cart)=  0.15111052 RMS(Int)=  1.14557159 XScale=  1.70455240
+ RedQX1 iteration     1 Try  5 RMS(Cart)=  0.18593943 RMS(Int)=  1.15763818 XScale=  1.25957730
+ RedQX1 iteration     1 Try  6 RMS(Cart)=  0.17134199 RMS(Int)=  1.13737971 XScale=  1.24943216
+ RedQX1 iteration     2 Try  1 RMS(Cart)=  0.03737909 RMS(Int)=  1.14027007 XScale=  1.24892789
+ RedQX1 iteration     2 Try  2 RMS(Cart)=  0.04289126 RMS(Int)=  1.14787962 XScale=  1.24159821
+ RedQX1 iteration     2 Try  3 RMS(Cart)=  0.05076299 RMS(Int)=  1.16780151 XScale=  1.22329754
+ RedQX1 iteration     2 Try  4 RMS(Cart)=  0.07674732 RMS(Int)=  1.18779389 XScale=  1.20145542
+ RedQX1 iteration     2 Try  5 RMS(Cart)=  0.17635264 RMS(Int)=  1.18938706 XScale=  1.14001671
+ RedQX1 iteration     2 Try  6 RMS(Cart)=  0.21817009 RMS(Int)=  1.20790004 XScale=  1.17046287
+ RedQX1 iteration     3 Try  1 RMS(Cart)=  0.04488829 RMS(Int)=  1.20436257 XScale=  1.15600639
+ RedQX1 iteration     3 Try  2 RMS(Cart)=  0.05327455 RMS(Int)=  1.23335945 XScale=  1.13977698
+ RedQX1 iteration     3 Try  3 RMS(Cart)=  0.07470878 RMS(Int)=  1.23421764 XScale=  1.12173163
+ RedQX1 iteration     3 Try  4 RMS(Cart)=  0.10038281 RMS(Int)=  1.24914140 XScale=  1.10503008
+ RedQX1 iteration     3 Try  5 RMS(Cart)=  0.25600189 RMS(Int)=  1.22695222 XScale=  1.08611382
+ RedQX1 iteration     3 Try  6 RMS(Cart)=  0.26723680 RMS(Int)=  1.30451109 XScale=  1.01524698
+ RedQX1 iteration     4 Try  1 RMS(Cart)=  0.08050462 RMS(Int)=  1.24779089 XScale=  1.00540540
+ RedQX1 iteration     4 Try  2 RMS(Cart)=  0.07367513 RMS(Int)=  1.19279647 XScale=  0.98851561
+ RedQX1 iteration     5 Try  1 RMS(Cart)=  0.05894010 RMS(Int)=  1.27792814 XScale=  0.99118959
+ RedQX1 iteration     6 Try  1 RMS(Cart)=  0.01178802 RMS(Int)=  1.24911719 XScale=  1.00241215
+ RedQX1 iteration     6 Try  2 RMS(Cart)=  0.01229867 RMS(Int)=  1.25060901 XScale=  0.99921306
+ RedQX1 iteration     6 Try  3 RMS(Cart)=  0.01286172 RMS(Int)=  1.25229085 XScale=  0.99578622
+ RedQX1 iteration     7 Try  1 RMS(Cart)=  0.01183278 RMS(Int)=  1.25215121 XScale=  0.99606420
+ RedQX1 iteration     8 Try  1 RMS(Cart)=  0.00236656 RMS(Int)=  1.25090796 XScale=  0.99859051
+ RedQX1 iteration     9 Try  1 RMS(Cart)=  0.00047331 RMS(Int)=  1.25066841 XScale=  0.99908884
+ RedQX1 iteration     9 Try  2 RMS(Cart)=  0.00047411 RMS(Int)=  1.25072809 XScale=  0.99896430
+ RedQX1 iteration    10 Try  1 RMS(Cart)=  0.00047335 RMS(Int)=  1.25072800 XScale=  0.99896450
+ RedQX1 iteration    11 Try  1 RMS(Cart)=  0.00009467 RMS(Int)=  1.25068032 XScale=  0.99906399
+ RedQX1 iteration    11 Try  2 RMS(Cart)=  0.00009470 RMS(Int)=  1.25069223 XScale=  0.99903912
+ RedQX1 iteration    11 Try  3 RMS(Cart)=  0.00009473 RMS(Int)=  1.25070415 XScale=  0.99901423
+ RedQX1 iteration    11 Try  4 RMS(Cart)=  0.00009477 RMS(Int)=  1.25071608 XScale=  0.99898934
+ RedQX1 iteration    12 Try  1 RMS(Cart)=  0.00009468 RMS(Int)=  1.25071607 XScale=  0.99898936
+ RedQX1 iteration    13 Try  1 RMS(Cart)=  0.00001894 RMS(Int)=  1.25070653 XScale=  0.99900926
+ RedQX1 iteration    13 Try  2 RMS(Cart)=  0.00001894 RMS(Int)=  1.25070892 XScale=  0.99900429
+ RedQX1 iteration    13 Try  3 RMS(Cart)=  0.00001894 RMS(Int)=  1.25071130 XScale=  0.99899931
+ RedQX1 iteration    14 Try  1 RMS(Cart)=  0.00001894 RMS(Int)=  1.25071130 XScale=  0.99899931
+ RedQX1 iteration    15 Try  1 RMS(Cart)=  0.00000379 RMS(Int)=  1.25070940 XScale=  0.99900329
+ RedQX1 iteration    15 Try  2 RMS(Cart)=  0.00000379 RMS(Int)=  1.25070987 XScale=  0.99900230
+ RedQX1 iteration    15 Try  3 RMS(Cart)=  0.00000379 RMS(Int)=  1.25071035 XScale=  0.99900130
+ RedQX1 iteration    15 Try  4 RMS(Cart)=  0.00000379 RMS(Int)=  1.25071083 XScale=  0.99900031
+ RedQX1 iteration    15 Try  5 RMS(Cart)=  0.00000379 RMS(Int)=  1.25071130 XScale=  0.99899931
+ RedQX1 iteration    16 Try  1 RMS(Cart)=  0.00000379 RMS(Int)=  1.25071130 XScale=  0.99899931
+ RedQX1 iteration    17 Try  1 RMS(Cart)=  0.00000076 RMS(Int)=  1.25071092 XScale=  0.99900011
+ RedQX1 iteration    17 Try  2 RMS(Cart)=  0.00000076 RMS(Int)=  1.25071102 XScale=  0.99899991
+ RedQX1 iteration    18 Try  1 RMS(Cart)=  0.00000076 RMS(Int)=  1.25071102 XScale=  0.99899991
+ RedQX1 iteration    19 Try  1 RMS(Cart)=  0.00000015 RMS(Int)=  1.25071094 XScale=  0.99900007
+ RedQX1 iteration    19 Try  2 RMS(Cart)=  0.00000015 RMS(Int)=  1.25071096 XScale=  0.99900003
+ RedQX1 iteration    19 Try  3 RMS(Cart)=  0.00000015 RMS(Int)=  1.25071098 XScale=  0.99899999
+ RedQX1 iteration    20 Try  1 RMS(Cart)=  0.00000015 RMS(Int)=  1.25071098 XScale=  0.99899999
+ Old curvilinear step not converged, using linear step:
+ SCX= 9.04D+00 DXMaxT= 3.47-314 SCLim= 1.74-314 Fact= 1.92-315
+ RedCar/ORedCr failed for GTrans.
+ Error termination via Lnk1e in C:\G09W\l101.exe at Tue Mar 10 17:39:13 2026.
+ Job cpu time:       0 days  0 hours  0 minutes  1.0 seconds.
+ File lengths (MBytes):  RWF=      5 Int=      0 D2E=      0 Chk=      1 Scr=      1
